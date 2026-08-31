@@ -1,5 +1,7 @@
 # 📊 E-Commerce Sales Analysis Dashboard
 
+<img width="2075" height="1200" alt="dashboard-overview" src="https://github.com/user-attachments/assets/21b49dd2-a54b-497e-ad09-3e1354f5df80" />
+
 ## 🚀 Project Overview
 
 An interactive **Power BI E-Commerce Sales Analysis Dashboard** developed to transform raw sales data into actionable business insights.
